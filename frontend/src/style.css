@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  /* Agent Mode Colors */
+  --color-agent-bg: #E0E5EC;
+  --color-agent-primary: #5B8DEF;
+  --color-agent-primary-hover: #4A7DE0;
+  --color-agent-success: #6FCF97;
+  --color-agent-warning: #F2C94C;
+  --color-agent-danger: #EB5757;
+  --color-agent-text-main: #4A5568;
+  --color-agent-text-sub: #A0AEC0;
+  --color-agent-divider: rgba(160, 174, 192, 0.3);
+
+  /* Classic Mode Colors */
+  --color-classic-bg: #F8FAFC;
+  --color-classic-card: #FFFFFF;
+  --color-classic-primary: #2563EB;
+  --color-classic-primary-hover: #1D4ED8;
+  --color-classic-success: #059669;
+  --color-classic-warning: #D97706;
+  --color-classic-danger: #DC2626;
+  --color-classic-text-main: #0F172A;
+  --color-classic-text-sub: #64748B;
+  --color-classic-border: #E2E8F0;
+  --color-classic-hover-bg: #F1F5F9;
+
+  /* Screen / Dashboard Colors */
+  --color-screen-bg: #0F172A;
+  --color-screen-card: rgba(30, 41, 59, 0.6);
+  --color-screen-primary: #5B8DEF;
+  --color-screen-secondary: #6FCF97;
+  --color-screen-tertiary: #F2C94C;
+  --color-screen-quaternary: #EB5757;
+  --color-screen-text-main: #F8FAFC;
+  --color-screen-text-sub: #94A3B8;
+
+  /* Font Families */
+  --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "Roboto Mono", "SF Mono", ui-monospace, monospace;
+
+  /* Spacing (8px base) */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-3xl: 28px;
+  --radius-4xl: 36px;
+  --radius-full: 9999px;
+}
+
+/* Global resets */
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Neumorphic shadows as CSS custom properties for reuse */
+:root {
+  --shadow-raised: 8px 8px 16px #b8b9be, -8px -8px 16px #ffffff;
+  --shadow-raised-strong: 10px 10px 20px #b8b9be, -10px -10px 20px #ffffff;
+  --shadow-raised-hover: 6px 6px 12px #b8b9be, -6px -6px 12px #ffffff;
+  --shadow-inset: inset 6px 6px 10px #b8b9be, inset -6px -6px 10px #ffffff;
+  --shadow-inset-deep: inset 8px 8px 16px #b8b9be, inset -8px -8px 16px #ffffff;
+  --shadow-classic-sm: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-classic-md: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -2px rgba(0,0,0,0.05);
+  --shadow-classic-lg: 0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -4px rgba(0,0,0,0.05);
+  --shadow-glow-blue: 0 0 20px rgba(91,141,239,0.3);
+  --shadow-glow-red: 0 0 24px rgba(235,87,87,0.4);
+}
+
+/* Scrollbar hide utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Loading animation keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes breathe {
+  0%, 100% { box-shadow: 0 0 20px rgba(91,141,239,0.3); }
+  50% { box-shadow: 0 0 40px rgba(91,141,239,0.6); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(1.3); opacity: 0; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.animate-breathe {
+  animation: breathe 2s ease-in-out infinite;
+}
