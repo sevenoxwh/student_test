@@ -1,3 +1,5 @@
+测试网站：https://cok3dq7jpy.aiforce.cloud/app/app_4kbvpsyca8c8k/#/
+
 # 高校智慧宿舍管理系统 (SDMS) 需求与技术选型分析书
 
 ## 一、 项目背景与建设意义 (Background & Significance)
